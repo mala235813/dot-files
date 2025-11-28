@@ -1,0 +1,40 @@
+[init]
+	defaultBranch = master
+[user]
+  name = Mårten Larsson
+
+[merge]
+  tool = kdiff3
+
+[mergetool "kdiff3"]
+  trustExitCode = true
+
+[diff]
+  tool = kdiff3
+
+[difftool "kdiff3"]
+  trustExitCode = false
+
+[difftool "magit"]
+  cmd = emacsclient -c -F '(fullscreen . fullboth) -e '(magit-status)'
+  trustExitCode = false
+
+[core]
+  editor = nvim
+  pager = less -X -F
+
+[pull]
+  ff = only
+  rebase = true
+
+[rebase]
+  autoStash = true
+
+[icdiff]
+  options = --highlight --line-numbers
+
+[maintenance]
+	repo = /home/mala/git/modular
+	repo = /home/mala/git/maptuner-app
+[advice]
+	skippedCherryPicks = false
